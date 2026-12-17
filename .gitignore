@@ -1,0 +1,30 @@
+# Quartus 編譯與暫存資料夾
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+hc_output/
+qdb/
+
+# Quartus 產生的報表、燒錄檔與個人工作區設定
+*.rpt
+*.chg
+*.log
+*.htm
+*.eqn
+*.pin
+*.sof
+*.pof
+*.jic
+*.rbf
+*.ttf
+*.summary
+*.smsg
+*.done
+*.jdi
+*.sld
+*.qws
+*.bak
+*.orig
+*.qdf
