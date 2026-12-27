@@ -102,6 +102,7 @@ module top (
         .clk_50m   (MAX10_CLK1_50),
         .reset_n   (reset_n),
         .score_inc (score_inc),
+		  .game_over (game_over),
         .hex0      (HEX0),
         .hex1      (HEX1),
         .hex2      (HEX2),
