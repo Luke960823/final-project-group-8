@@ -40,8 +40,10 @@ module top (
     wire [9:0]  bullet_x;
     wire [8:0]  bullet_y;
     wire        bullet_active;
-    wire [9:0]  meteor_x;
-    wire [8:0]  meteor_y;
+    wire [69:0] meteor_x_flat; // 7 × 10 bits
+	 wire [62:0] meteor_y_flat; // 7 × 9 bits
+	 wire [6:0] meteor_active;
+	 wire [1:0] lives;
     wire        game_over;
 
     // [模組三 -> 模組四] 計分觸發訊號
@@ -71,8 +73,10 @@ module top (
         .bullet_x      (bullet_x),
         .bullet_y      (bullet_y),
         .bullet_active (bullet_active),
-        .meteor_x      (meteor_x),
-        .meteor_y      (meteor_y),
+        .meteor_x_flat (meteor_x_flat),
+		  .meteor_y_flat (meteor_y_flat),
+		  .meteor_active (meteor_active),
+		  .lives         (lives),
         .game_over     (game_over),
         .vga_r         (VGA_R),
         .vga_g         (VGA_G),
@@ -91,8 +95,10 @@ module top (
         .bullet_x      (bullet_x),
         .bullet_y      (bullet_y),
         .bullet_active (bullet_active),
-        .meteor_x      (meteor_x),
-        .meteor_y      (meteor_y),
+        .meteor_x_flat (meteor_x_flat),
+		  .meteor_y_flat (meteor_y_flat),
+		  .meteor_active (meteor_active),
+		  .lives         (lives),
         .game_over     (game_over),
         .score_inc     (score_inc)
     );
